@@ -250,7 +250,7 @@ const N=Q.length, L='ABCDE';
 const SIT={entregue:'Entregue',aba:'Encerrado: trocou de aba ou de aplicativo',fora:'Encerrado: clicou fora da página',fechou:'Encerrado: fechou ou recarregou a página'};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const API='COLE_AQUI_A_URL'; // URL do app da Web do Apps Script (termina em /exec)
+const API='https://script.google.com/macros/s/AKfycbynD1asPF2V16r9SMs_cOppzBkWhYqRuFD2QE2XXVXDakvsdYBEp1iPAngNvbSB-iZhGw/exec'; // URL do app da Web do Apps Script (termina em /exec)
 const run=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(API)||null;
 let mode=run?'gas':'pending',db=null,usr=null,uid='',dls=null,teacher=false;
 let st=null,armed=false,blurT=0,busy=false,again=false,tries=0;
